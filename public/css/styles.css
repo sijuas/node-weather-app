@@ -1,0 +1,33 @@
+body{
+    /* background-color: cadetblue; */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #FFF;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh;
+}
+.main-content{
+    flex-grow: 1;
+}
+h1{
+    font-size: 68px;
+}
+header a{
+    text-decoration: none;
+    margin-right: 10px;
+    color: rgb(41, 25, 100);
+}
+footer{
+    color: #888888;
+}
+img.potrait{
+    width: 200px;
+}

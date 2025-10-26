@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Weather</title>
+        <link rel="icon" href="/images/icon.png" />
+        <link rel="stylesheet" href="/css/styles.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="main-content">
+                {{>header}}
+                <p>Search for the weather here!</p>
+                <form>
+                    <input type="text" placeholder="Address" />
+                    <button>Search</button>
+                </form>
+                <p id="message-1"></p>
+                <p id="message-2"></p>
+            </div>
+            {{>footer}}
+        </div>
+        <script type="text/javascript" src="/js/script.js"></script>
+    </body>
+</html>
